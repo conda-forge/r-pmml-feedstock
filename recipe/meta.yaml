@@ -1,4 +1,4 @@
-{% set version = "2.6.0" %}
+{% set version = "2.6.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/pmml_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/pmml/pmml_{{ version }}.tar.gz
-  sha256: 962f4781a7663b53d8d91a3c21233839a62f2574479fc2d8333c47c849bc0ffd
+  sha256: db69f941687271f05e41220a0e4f306b8fb534d797355a1de91a4aae2d451465
 
 build:
   number: 0
