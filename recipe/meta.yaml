@@ -3,7 +3,7 @@
 
 package:
   name: r-pmml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db69f941687271f05e41220a0e4f306b8fb534d797355a1de91a4aae2d451465
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
